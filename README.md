@@ -1,7 +1,16 @@
 # Md. Sozib Hossain
 
-I’m an Assistant Professor in the [Department of Computer Science & Engineering](https://www.cse.ruet.ac.bd/md.-sozib-hossain) at Rajshahi University of Engineering & Technology (RUET), Bangladesh.
+Assistant Professor in [Computer Science & Engineering](https://www.cse.ruet.ac.bd/md.-sozib-hossain), Rajshahi University of Engineering & Technology (RUET), Bangladesh.
 
-I share code, datasets and teaching materials to help students and researchers reproduce experiments, compare methods and build on each other’s work.
+**Research:** deep learning for computer-aided diagnosis, mainly lung nodules in CT scans, and explainable AI. Papers and CV: [mdsozibhossain.com](https://mdsozibhossain.com/)
 
-[Academic website](https://msozibhossain.github.io/) · [Publications](https://msozibhossain.github.io/publications.html) · [Google Scholar](https://scholar.google.com/citations?user=6tZx_AsAAAAJ) · [Datasets and notebooks on Kaggle](https://www.kaggle.com/sozibhossain)
+**Teaching:** slides, interactive demos and reading for my courses, free to use: [msozibhossain.github.io](https://msozibhossain.github.io/)
+
+| Course | |
+| --- | --- |
+| CSE 2205 | Microprocessors, Microcontrollers and Assembly Language |
+| CSE 3103 | Theory of Computation |
+| CSE 3203 | Data Communication |
+| CSE 4201 | Computer Graphics |
+
+[ORCID](https://orcid.org/0009-0004-4410-6496) · [Google Scholar](https://scholar.google.com/citations?user=6tZx_AsAAAAJ) · [Kaggle](https://www.kaggle.com/sozibhossain) · [LinkedIn](https://www.linkedin.com/in/mdsozibhossain/)
